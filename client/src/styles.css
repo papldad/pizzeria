@@ -1,0 +1,30 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #fff8f0; color: #222; }
+.navbar { display: flex; gap: 10px; align-items: center; background: #d35400; padding: 10px 20px; position: sticky; top: 0; }
+.logo { font-weight: bold; color: #fff; font-size: 20px; margin-right: 20px; }
+.nav-btn { background: none; border: none; color: #fff; cursor: pointer; padding: 6px 10px; }
+.nav-btn.active { background: #a04000; border-radius: 4px; }
+.user-name { color: #ffe0b3; margin-left: auto; }
+.container { max-width: 1000px; margin: 20px auto; padding: 0 10px; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 15px 0; }
+.filters input, .filters select { padding: 6px; }
+.catalog { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+.card { background: #fff; border: 1px solid #e0c9a6; border-radius: 8px; padding: 12px; }
+.price { color: #d35400; font-weight: bold; }
+.btn { background: #d35400; color: #fff; border: none; padding: 8px 14px; border-radius: 4px; cursor: pointer; margin: 4px 4px 0 0; }
+.btn:hover { background: #a04000; }
+.field { margin-bottom: 10px; }
+.field label { display: block; margin-bottom: 4px; }
+.field input, .field select { padding: 6px; width: 100%; max-width: 320px; }
+.error { color: #c0392b; margin: 8px 0; }
+table { border-collapse: collapse; width: 100%; margin: 15px 0; background: #fff; }
+th, td { border: 1px solid #ccc; padding: 6px 8px; text-align: left; }
+th { background: #f5e6d3; }
+.footer { background: #333; color: #ccc; padding: 15px 20px; margin-top: 30px; }
+.clock { display: flex; gap: 15px; align-items: center; flex-wrap: wrap; }
+.detail, .auth, .cabinet { background: #fff; padding: 15px; border-radius: 8px; }
+@media (max-width: 800px) { .catalog { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 500px) { .catalog { grid-template-columns: 1fr; } }
+.oauth { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+.oauth .btn { background: #555; }
+.oauth .btn:hover { background: #333; }
